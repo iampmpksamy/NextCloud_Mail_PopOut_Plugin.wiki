@@ -2,6 +2,19 @@
 
 Mail Pop-out makes the Nextcloud Mail composer draggable and resizable and lets you detach the live composer into a separate browser window.
 
+## Project snapshot
+
+- Version: **1.0.2**
+- Status: **Stable**
+- Nextcloud: **32–35**
+- Nextcloud Mail: **5.10+**
+- PHP: **8.1–8.5**
+- License: **AGPL-3.0-or-later**
+- Author: **[IAMPMPKSAMY](https://pmpksamy.com/)**
+- Plugins Hub: **[Mail Pop-out](https://pluginshub.pmpksamy.com/nextcloud/mailpopout/)**
+
+**Topics:** `nextcloud` · `nextcloud-app` · `nextcloud-mail` · `email` · `composer` · `productivity`
+
 ![Annotated Mail Pop-out composer](https://raw.githubusercontent.com/iampmpksamy/NextCloud_Mail_PopOut_Plugin/main/docs/images/mail-popout-composer-mockup.png)
 
 The highlighted control opens the existing composer in a new browser window. Recipients, message content, attachments, drafts, and Mail's Send action remain managed by Nextcloud Mail.
@@ -24,6 +37,7 @@ The highlighted control opens the existing composer in a new browser window. Rec
 
 ## Contact
 
+- Plugins Hub: https://pluginshub.pmpksamy.com/nextcloud/mailpopout/
 - Email: [Maalig@pmpksamy.com](mailto:Maalig@pmpksamy.com)
 - Website: https://pmpksamy.com
 - Issues: https://github.com/iampmpksamy/NextCloud_Mail_PopOut_Plugin/issues
